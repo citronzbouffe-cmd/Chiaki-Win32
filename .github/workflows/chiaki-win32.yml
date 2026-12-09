@@ -36,7 +36,7 @@ jobs:
       - name: Installer vcpkg
         shell: pwsh
         run: |
-          git clone --depth 1 --branch 2023.02.24 https://github.com/microsoft/vcpkg.git "$env:RUNNER_TEMP\vcpkg"
+         git clone --depth 1 --branch 2026.10.16 https://github.com/microsoft/vcpkg.git "$env:RUNNER_TEMP\vcpkg"
           & "$env:RUNNER_TEMP\vcpkg\bootstrap-vcpkg.bat" -disableMetrics
 
       - name: Correction telechargement 7-Zip
