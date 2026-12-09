@@ -61,7 +61,7 @@ jobs:
             -DCHIAKI_ENABLE_SETSU=OFF `
             -DCHIAKI_USE_SYSTEM_NANOPB=OFF `
             -DCHIAKI_USE_SYSTEM_JERASURE=OFF `
-            -DCMAKE_DISABLE_FIND_PACKAGE_PkgConfig=ON
+            -DCMAKE_DISABLE_FIND_PACKAGE_PkgConfig=OFF
 
       - name: Compiler Chiaki
         run: cmake --build build --config Release --target chiaki --parallel 4
