@@ -39,15 +39,7 @@ jobs:
          git clone --depth 1 --branch 2026.10.16 https://github.com/microsoft/vcpkg.git "$env:RUNNER_TEMP\vcpkg"
           & "$env:RUNNER_TEMP\vcpkg\bootstrap-vcpkg.bat" -disableMetrics
 
-      - name: Correction telechargement 7-Zip
-        shell: pwsh
-        run: |
-          $dir = "$env:RUNNER_TEMP\vcpkg\downloads"
-          New-Item -ItemType Directory -Force $dir
-          Invoke-WebRequest `
-            -Uri "https://github.com/ip7z/7zip/releases/download/21.07/7z2107-extra.7z" `
-            -OutFile "$dir\7z2107-extra.7z"
-
+   
       - name: Installer les bibliotheques 32 bits
         shell: pwsh
         run: |
